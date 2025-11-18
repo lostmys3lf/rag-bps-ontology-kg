@@ -1,0 +1,4244 @@
+[
+  {
+    "text": "Indeks Pembangunan Manusia di Aceh pada tahun 2020 sebesar 73.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.29
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Utara pada tahun 2020 sebesar 73.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.62
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Barat pada tahun 2020 sebesar 74.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.29
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Riau pada tahun 2020 sebesar 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jambi pada tahun 2020 sebesar 72.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.29
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Selatan pada tahun 2020 sebesar 71.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.62
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Bengkulu pada tahun 2020 sebesar 72.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.93
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Lampung pada tahun 2020 sebesar 71.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.04
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kepulauan Bangka Belitung pada tahun 2020 sebesar 72.74.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.74
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kepulauan Riau pada tahun 2020 sebesar 77.69.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 77.69
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di DKI Jakarta pada tahun 2020 sebesar 81.92.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 81.92
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Barat pada tahun 2020 sebesar 72.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.61
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Tengah pada tahun 2020 sebesar 71.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.88
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di DI Yogyakarta pada tahun 2020 sebesar 79.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 79.95
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Timur pada tahun 2020 sebesar 73.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.04
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Banten pada tahun 2020 sebesar 74.41.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.41
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Bali pada tahun 2020 sebesar 76.52.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 76.52
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Nusa Tenggara Barat pada tahun 2020 sebesar 70.46.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.46
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Nusa Tenggara Timur pada tahun 2020 sebesar 66.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 66.93
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Barat pada tahun 2020 sebesar 68.76.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.76
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Tengah pada tahun 2020 sebesar 72.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.62
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Selatan pada tahun 2020 sebesar 73.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.09
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Timur pada tahun 2020 sebesar 75.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 75.94
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Utara pada tahun 2020 sebesar 71.0.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.0
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Utara pada tahun 2020 sebesar 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Tengah pada tahun 2020 sebesar 70.31.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.31
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Selatan pada tahun 2020 sebesar 73.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.08
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Tenggara pada tahun 2020 sebesar 71.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.61
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Gorontalo pada tahun 2020 sebesar 69.51.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.51
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Barat pada tahun 2020 sebesar 68.4.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.4
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Maluku pada tahun 2020 sebesar 71.34.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.34
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Maluku Utara pada tahun 2020 sebesar 69.3.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.3
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Barat pada tahun 2020 sebesar 65.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 65.94
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Barat Daya pada tahun 2020 sebesar nan.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat Daya",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua pada tahun 2020 sebesar 61.22.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 61.22
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Selatan pada tahun 2020 sebesar nan.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Tengah pada tahun 2020 sebesar nan.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Pegunungan pada tahun 2020 sebesar nan.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Pegunungan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Indonesia pada tahun 2020 sebesar 72.81.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.81
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Aceh pada tahun 2023 sebesar 74.7.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.7
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Utara pada tahun 2023 sebesar 75.13.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.13
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Barat pada tahun 2023 sebesar 75.64.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.64
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Riau pada tahun 2023 sebesar 74.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.95
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jambi pada tahun 2023 sebesar 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sumatera Selatan pada tahun 2023 sebesar 73.18.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.18
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Bengkulu pada tahun 2023 sebesar 74.3.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.3
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Lampung pada tahun 2023 sebesar 72.48.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.48
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kepulauan Bangka Belitung pada tahun 2023 sebesar 74.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.09
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kepulauan Riau pada tahun 2023 sebesar 79.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 79.08
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di DKI Jakarta pada tahun 2023 sebesar 83.55.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 83.55
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Barat pada tahun 2023 sebesar 74.24.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.24
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Tengah pada tahun 2023 sebesar 73.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.39
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di DI Yogyakarta pada tahun 2023 sebesar 81.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 81.09
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Jawa Timur pada tahun 2023 sebesar 74.65.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.65
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Banten pada tahun 2023 sebesar 75.77.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.77
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Bali pada tahun 2023 sebesar 78.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.01
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Nusa Tenggara Barat pada tahun 2023 sebesar 72.37.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.37
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Nusa Tenggara Timur pada tahun 2023 sebesar 68.4.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 68.4
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Barat pada tahun 2023 sebesar 70.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.47
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Tengah pada tahun 2023 sebesar 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Selatan pada tahun 2023 sebesar 74.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.66
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Timur pada tahun 2023 sebesar 78.2.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.2
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Kalimantan Utara pada tahun 2023 sebesar 72.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.88
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Utara pada tahun 2023 sebesar 75.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.04
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Tengah pada tahun 2023 sebesar 71.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.66
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Selatan pada tahun 2023 sebesar 74.6.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.6
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Tenggara pada tahun 2023 sebesar 72.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.94
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Gorontalo pada tahun 2023 sebesar 71.25.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.25
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Sulawesi Barat pada tahun 2023 sebesar 69.8.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 69.8
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Maluku pada tahun 2023 sebesar 72.75.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.75
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Maluku Utara pada tahun 2023 sebesar 70.98.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.98
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Barat pada tahun 2023 sebesar 67.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 67.47
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Barat Daya pada tahun 2023 sebesar tidak ada data",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat Daya",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua pada tahun 2023 sebesar 63.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 63.01
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Selatan pada tahun 2023 sebesar tidak ada data",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Tengah pada tahun 2023 sebesar tidak ada data",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Papua Pegunungan pada tahun 2023 sebesar tidak ada data",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Pegunungan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia di Indonesia pada tahun 2023 sebesar 74.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.39
+    }
+  },
+  {
+    "text": "Inflasi di Kota Batam pada bulan 0.87 tahun 2025 sebesar 0.03 persen.",
+    "metadata": {
+      "tema": "inflasi",
+      "tahun": 2025,
+      "sumber": "Inflasi, 2025.csv",
+      "value": 0.03
+    }
+  },
+  {
+    "text": "Inflasi di Kota Tanjungpinang pada bulan -1.57 tahun 2025 sebesar -0.45 persen.",
+    "metadata": {
+      "tema": "inflasi",
+      "tahun": 2025,
+      "sumber": "Inflasi, 2025.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Aceh sebanyak 627534 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sumatera Utara sebanyak 602999 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sumatera Barat sebanyak 667925 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Riau sebanyak 658611 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Jambi sebanyak 599688 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sumatera Selatan sebanyak 520754 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Bengkulu sebanyak 637142 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Lampung sebanyak 559011 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kepulauan Bangka Belitung sebanyak 874204 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kepulauan Riau sebanyak 742526 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di DKI Jakarta sebanyak 792515 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Jawa Barat sebanyak 495229 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Jawa Tengah sebanyak 477580 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di DI Yogyakarta sebanyak 573022 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Jawa Timur sebanyak 507286 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Banten sebanyak 618721 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Bali sebanyak 529643 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Nusa Tenggara Barat sebanyak 498996 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Nusa Tenggara Timur sebanyak 507203 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kalimantan Barat sebanyak 563288 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kalimantan Tengah sebanyak 596184 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kalimantan Selatan sebanyak 604266 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kalimantan Timur sebanyak 790186 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Kalimantan Utara sebanyak 817876 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sulawesi Utara sebanyak 463432 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sulawesi Tengah sebanyak 568248 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sulawesi Selatan sebanyak 436025 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sulawesi Tenggara sebanyak 443980 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Gorontalo sebanyak 442194 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Sulawesi Barat sebanyak 433131 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Maluku sebanyak 684020 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Maluku Utara sebanyak 564733 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua Barat sebanyak 728619 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua Barat Daya sebanyak 0 alias tidak ada data.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua sebanyak 686469 jiwa",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua Selatan sebanyak 0 alias tidak ada data.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua Tengah sebanyak 0 alias tidak ada data.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Papua Pegunungan sebanyak 0 alias tidak ada data.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "Pada tahun 2023, jumlah penduduk miskin di Indonesia sebanyak 550458 jiwa.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "tahun": 2023,
+      "sumber": "Jumlah dan Persentase Penduduk Miskin Menurut Provinsi, 2023.csv"
+    }
+  },
+  {
+    "text": "15-19, 22.34",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "20-24, 15.34",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "25-29, 7.14",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "30-34, 3.37",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "35-39, 2.25",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "40-44, 1.9",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "45-49, 1.71",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "50-54, 1.75",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "55-59, 1.59",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "60 keatas, 1.49",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "Rata-Rata, 4.91",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "Tingkat Pengangguran Terbuka Berdasarkan Kelompok Umur, 2024.csv"
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di nan pada tahun 2025 sebesar 2025 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "nan",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 2025.0
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di nan pada tahun 2025 sebesar Februari persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "nan",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv"
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di ACEH pada tahun 2025 sebesar 5.5 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "ACEH",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 5.5
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SUMATERA UTARA pada tahun 2025 sebesar 5.05 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SUMATERA UTARA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 5.05
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SUMATERA BARAT pada tahun 2025 sebesar 5.69 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SUMATERA BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 5.69
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di RIAU pada tahun 2025 sebesar 4.12 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "RIAU",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.12
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di JAMBI pada tahun 2025 sebesar 4.48 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "JAMBI",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.48
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SUMATERA SELATAN pada tahun 2025 sebesar 3.89 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SUMATERA SELATAN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.89
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di BENGKULU pada tahun 2025 sebesar 3.24 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "BENGKULU",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.24
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di LAMPUNG pada tahun 2025 sebesar 4.07 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "LAMPUNG",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.07
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KEP. BANGKA BELITUNG pada tahun 2025 sebesar 4.17 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.17
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KEP. RIAU pada tahun 2025 sebesar 6.89 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.89
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di DKI JAKARTA pada tahun 2025 sebesar 6.18 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "DKI JAKARTA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.18
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di JAWA BARAT pada tahun 2025 sebesar 6.74 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "JAWA BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.74
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di JAWA TENGAH pada tahun 2025 sebesar 4.33 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "JAWA TENGAH",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.33
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di DI YOGYAKARTA pada tahun 2025 sebesar 3.18 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "DI YOGYAKARTA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.18
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di JAWA TIMUR pada tahun 2025 sebesar 3.61 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "JAWA TIMUR",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.61
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di BANTEN pada tahun 2025 sebesar 6.64 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "BANTEN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.64
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di BALI pada tahun 2025 sebesar 1.58 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "BALI",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 1.58
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di NUSA TENGGARA BARAT pada tahun 2025 sebesar 3.22 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "NUSA TENGGARA BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.22
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di NUSA TENGGARA TIMUR pada tahun 2025 sebesar 3.23 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "NUSA TENGGARA TIMUR",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.23
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KALIMANTAN BARAT pada tahun 2025 sebesar 4.23 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "KALIMANTAN BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.23
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KALIMANTAN TENGAH pada tahun 2025 sebesar 3.47 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "KALIMANTAN TENGAH",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.47
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KALIMANTAN SELATAN pada tahun 2025 sebesar 3.94 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "KALIMANTAN SELATAN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.94
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KALIMANTAN TIMUR pada tahun 2025 sebesar 5.33 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "KALIMANTAN TIMUR",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 5.33
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di KALIMANTAN UTARA pada tahun 2025 sebesar 3.9 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "KALIMANTAN UTARA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.9
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SULAWESI UTARA pada tahun 2025 sebesar 6.03 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SULAWESI UTARA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.03
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SULAWESI TENGAH pada tahun 2025 sebesar 3.02 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SULAWESI TENGAH",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.02
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SULAWESI SELATAN pada tahun 2025 sebesar 4.96 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SULAWESI SELATAN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.96
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SULAWESI TENGGARA pada tahun 2025 sebesar 3.27 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SULAWESI TENGGARA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.27
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di GORONTALO pada tahun 2025 sebesar 3.12 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "GORONTALO",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.12
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di SULAWESI BARAT pada tahun 2025 sebesar 3.17 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "SULAWESI BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.17
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di MALUKU pada tahun 2025 sebesar 5.95 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "MALUKU",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 5.95
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di MALUKU UTARA pada tahun 2025 sebesar 4.26 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "MALUKU UTARA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.26
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA BARAT pada tahun 2025 sebesar 4.21 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA BARAT",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.21
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA BARAT DAYA pada tahun 2025 sebesar 6.61 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA BARAT DAYA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.61
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA pada tahun 2025 sebesar 6.92 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 6.92
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA SELATAN pada tahun 2025 sebesar 4.9 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA SELATAN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.9
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA TENGAH pada tahun 2025 sebesar 3.55 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA TENGAH",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 3.55
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di PAPUA PEGUNUNGAN pada tahun 2025 sebesar 1.68 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "PAPUA PEGUNUNGAN",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 1.68
+    }
+  },
+  {
+    "text": "Tingkat pengangguran terbuka di INDONESIA pada tahun 2025 sebesar 4.76 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "province": "INDONESIA",
+      "tahun": 2025,
+      "sumber": "Tingkat Pengangguran Terbuka Menurut Provinsi, 2025.csv",
+      "value": 4.76
+    }
+  },
+  {
+    "text": "Pada Mei 2024, inflasi Indonesia tercatat sebesar 2,84 persen secara year on year, lebih rendah dibandingkan periode yang sama tahun lalu yang mencapai 4,00 persen. Kelompok makanan, minuman, dan tembakau menjadi penyumbang utama inflasi.",
+    "metadata": {
+      "tema": "inflasi",
+      "tahun": 2024,
+      "sumber": "BRS_Inflasi_Mei2024",
+      "value": 2.84
+    }
+  },
+  {
+    "text": "Persentase penduduk miskin ekstrem pada Maret 2024 turun menjadi 1,02 persen, sejalan dengan berbagai program bantuan sosial yang digulirkan pemerintah.",
+    "metadata": {
+      "tema": "kemiskinan ekstrem",
+      "tahun": 2024,
+      "sumber": "BRS_Kemiskinan_Maret2024"
+    }
+  },
+  {
+    "text": "Tingkat Pengangguran Terbuka (TPT) nasional pada Februari 2024 sebesar 5,32 persen, sedikit menurun dibandingkan Februari 2023 yang sebesar 5,45 persen.",
+    "metadata": {
+      "tema": "pengangguran",
+      "tahun": 2024,
+      "sumber": "BRS_TPT_Februari2024",
+      "value": 5.32
+    }
+  },
+  {
+    "text": "Hasil survei e-commerce 2023 menunjukkan lebih dari 3,48 miliar transaksi daring terjadi di Indonesia, didominasi oleh kelompok usia 20–34 tahun.",
+    "metadata": {
+      "tema": "e-commerce",
+      "tahun": 2023,
+      "sumber": "Survei_Ecommerce_2023"
+    }
+  },
+  {
+    "text": "Ekonomi Indonesia tumbuh sebesar 5,11 persen (y-on-y) pada triwulan I-2024. Sektor industri pengolahan, perdagangan, dan konstruksi menjadi pendorong utama pertumbuhan ini.",
+    "metadata": {
+      "tema": "pertumbuhan ekonomi",
+      "tahun": 2024,
+      "sumber": "BRS_PDRB_Triwulan1_2024",
+      "value": 5.11
+    }
+  },
+  {
+    "text": "Nilai Indeks Pembangunan Manusia Indonesia pada tahun 2023 mencapai 74,39, meningkat 0,67 poin dibandingkan tahun sebelumnya, menandakan peningkatan aspek pendidikan dan kesehatan.",
+    "metadata": {
+      "tema": "ipm",
+      "tahun": 2023,
+      "sumber": "BRS_IPM_2023"
+    }
+  },
+  {
+    "text": "Jumlah penduduk usia produktif (15–64 tahun) pada 2024 diperkirakan mencapai 197 juta jiwa, memberikan potensi besar bagi pertumbuhan ekonomi jika didukung penyerapan tenaga kerja yang optimal.",
+    "metadata": {
+      "tema": "penduduk usia produktif",
+      "tahun": 2024,
+      "sumber": "BRS_PendudukUsiaProduktif_2024"
+    }
+  },
+  {
+    "text": "Neraca perdagangan Indonesia pada Mei 2024 kembali mencatat surplus sebesar 2,93 miliar dolar AS, dipicu oleh ekspor komoditas mineral dan pertanian.",
+    "metadata": {
+      "tema": "neraca perdagangan",
+      "tahun": 2024,
+      "sumber": "BRS_NeracaPerdagangan_Mei2024",
+      "value": 2.93
+    }
+  },
+  {
+    "text": "Survei Sosial Ekonomi Nasional 2023 menunjukkan peningkatan akses masyarakat terhadap air bersih dan sanitasi layak, terutama di wilayah perdesaan.",
+    "metadata": {
+      "tema": "kesejahteraan sosial",
+      "tahun": 2023,
+      "sumber": "SUSENAS_2023"
+    }
+  },
+  {
+    "text": "Selama tahun ajaran 2023/2024, sekitar 78 persen sekolah menengah di Indonesia sudah menerapkan sistem pembelajaran berbasis digital, mendukung percepatan transformasi pendidikan nasional.",
+    "metadata": {
+      "tema": "pendidikan digital",
+      "tahun": 2024,
+      "sumber": "BRS_PendidikanDigital_2024"
+    }
+  },
+  {
+    "text": "Data kemiskinan untuk unknown pada tahun 2023 menunjukkan informasi penting tentang tingkat kesejahteraan penduduk. Tingkat kemiskinan merupakan indikator sosial-ekonomi yang mencerminkan persentase penduduk yang hidup di bawah garis kemiskinan. Data ini penting untuk perencanaan program pengentasan kemiskinan dan evaluasi keberhasilan pembangunan ekonomi.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "province": "unknown",
+      "tahun": "2023",
+      "type": "contextual_summary",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Aceh mencapai 73.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Aceh adalah 73.29 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Aceh pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Aceh pada tahun 2020 adalah 73.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.29,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sumatera Utara mencapai 73.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Utara adalah 73.62 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Utara pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sumatera Utara pada tahun 2020 adalah 73.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.62,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sumatera Barat mencapai 74.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Barat adalah 74.29 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sumatera Barat pada tahun 2020 adalah 74.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.29,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Riau mencapai 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Riau adalah 73.67 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Riau pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Riau pada tahun 2020 adalah 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Jambi mencapai 72.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jambi adalah 72.29 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.29,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jambi pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Jambi pada tahun 2020 adalah 72.29.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.29,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sumatera Selatan mencapai 71.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Selatan adalah 71.62 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Selatan pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sumatera Selatan pada tahun 2020 adalah 71.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.62,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Bengkulu mencapai 72.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.93,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Bengkulu adalah 72.93 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.93,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Bengkulu pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Bengkulu pada tahun 2020 adalah 72.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.93,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Lampung mencapai 71.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Lampung adalah 71.04 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Lampung pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Lampung pada tahun 2020 adalah 71.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.04,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kepulauan Bangka Belitung mencapai 72.74.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.74,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kepulauan Bangka Belitung adalah 72.74 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.74,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kepulauan Bangka Belitung pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kepulauan Bangka Belitung pada tahun 2020 adalah 72.74.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.74,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kepulauan Riau mencapai 77.69.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 77.69,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kepulauan Riau adalah 77.69 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 77.69,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kepulauan Riau pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kepulauan Riau pada tahun 2020 adalah 77.69.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 77.69,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM DKI Jakarta mencapai 81.92.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 81.92,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk DKI Jakarta adalah 81.92 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 81.92,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM DKI Jakarta pada tahun 2020? A: Nilai Indeks Pembangunan Manusia DKI Jakarta pada tahun 2020 adalah 81.92.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 81.92,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Jawa Barat mencapai 72.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.61,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Barat adalah 72.61 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.61,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Jawa Barat pada tahun 2020 adalah 72.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.61,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Jawa Tengah mencapai 71.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.88,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Tengah adalah 71.88 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.88,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Tengah pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Jawa Tengah pada tahun 2020 adalah 71.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.88,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM DI Yogyakarta mencapai 79.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 79.95,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk DI Yogyakarta adalah 79.95 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 79.95,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM DI Yogyakarta pada tahun 2020? A: Nilai Indeks Pembangunan Manusia DI Yogyakarta pada tahun 2020 adalah 79.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 79.95,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Jawa Timur mencapai 73.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Timur adalah 73.04 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Timur pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Jawa Timur pada tahun 2020 adalah 73.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.04,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Banten mencapai 74.41.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.41,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Banten adalah 74.41 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.41,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Banten pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Banten pada tahun 2020 adalah 74.41.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 74.41,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Bali mencapai 76.52.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 76.52,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Bali adalah 76.52 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 76.52,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Bali pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Bali pada tahun 2020 adalah 76.52.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 76.52,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Nusa Tenggara Barat mencapai 70.46.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.46,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Nusa Tenggara Barat adalah 70.46 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.46,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Nusa Tenggara Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Nusa Tenggara Barat pada tahun 2020 adalah 70.46.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.46,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Nusa Tenggara Timur mencapai 66.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 66.93,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Nusa Tenggara Timur adalah 66.93 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 66.93,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Nusa Tenggara Timur pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Nusa Tenggara Timur pada tahun 2020 adalah 66.93.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 66.93,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kalimantan Barat mencapai 68.76.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.76,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Barat adalah 68.76 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.76,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kalimantan Barat pada tahun 2020 adalah 68.76.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.76,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kalimantan Tengah mencapai 72.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Tengah adalah 72.62 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.62,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Tengah pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kalimantan Tengah pada tahun 2020 adalah 72.62.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.62,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kalimantan Selatan mencapai 73.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Selatan adalah 73.09 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Selatan pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kalimantan Selatan pada tahun 2020 adalah 73.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.09,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kalimantan Timur mencapai 75.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 75.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Timur adalah 75.94 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 75.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Timur pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kalimantan Timur pada tahun 2020 adalah 75.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 75.94,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Kalimantan Utara mencapai 71.00.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.0,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Utara adalah 71.00 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.0,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Utara pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Kalimantan Utara pada tahun 2020 adalah 71.00.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.0,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sulawesi Utara mencapai 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Utara adalah 73.67 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Utara pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sulawesi Utara pada tahun 2020 adalah 73.67.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.67,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sulawesi Tengah mencapai 70.31.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.31,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Tengah adalah 70.31 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.31,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Tengah pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sulawesi Tengah pada tahun 2020 adalah 70.31.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 70.31,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sulawesi Selatan mencapai 73.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.08,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Selatan adalah 73.08 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.08,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Selatan pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sulawesi Selatan pada tahun 2020 adalah 73.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 73.08,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sulawesi Tenggara mencapai 71.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.61,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Tenggara adalah 71.61 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.61,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Tenggara pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sulawesi Tenggara pada tahun 2020 adalah 71.61.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.61,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Gorontalo mencapai 69.51.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.51,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Gorontalo adalah 69.51 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.51,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Gorontalo pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Gorontalo pada tahun 2020 adalah 69.51.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.51,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Sulawesi Barat mencapai 68.40.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.4,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Barat adalah 68.40 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.4,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Sulawesi Barat pada tahun 2020 adalah 68.40.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 68.4,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Maluku mencapai 71.34.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.34,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Maluku adalah 71.34 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.34,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Maluku pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Maluku pada tahun 2020 adalah 71.34.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 71.34,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Maluku Utara mencapai 69.30.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.3,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Maluku Utara adalah 69.30 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.3,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Maluku Utara pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Maluku Utara pada tahun 2020 adalah 69.30.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 69.3,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Papua Barat mencapai 65.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 65.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Papua Barat adalah 65.94 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 65.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Papua Barat pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Papua Barat pada tahun 2020 adalah 65.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 65.94,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Papua mencapai 61.22.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 61.22,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Papua adalah 61.22 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 61.22,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Papua pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Papua pada tahun 2020 adalah 61.22.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 61.22,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2020, IPM Indonesia mencapai 72.81.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.81,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Indonesia adalah 72.81 di tahun 2020.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.81,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Indonesia pada tahun 2020? A: Nilai Indeks Pembangunan Manusia Indonesia pada tahun 2020 adalah 72.81.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2020,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2020.csv",
+      "value": 72.81,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Aceh mencapai 74.70.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.7,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Aceh adalah 74.70 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.7,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Aceh pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Aceh pada tahun 2023 adalah 74.70.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Aceh",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.7,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sumatera Utara mencapai 75.13.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.13,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Utara adalah 75.13 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.13,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Utara pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sumatera Utara pada tahun 2023 adalah 75.13.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.13,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sumatera Barat mencapai 75.64.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.64,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Barat adalah 75.64 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.64,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sumatera Barat pada tahun 2023 adalah 75.64.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.64,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Riau mencapai 74.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.95,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Riau adalah 74.95 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.95,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Riau pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Riau pada tahun 2023 adalah 74.95.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.95,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Jambi mencapai 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jambi adalah 73.73 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jambi pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Jambi pada tahun 2023 adalah 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jambi",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sumatera Selatan mencapai 73.18.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.18,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sumatera Selatan adalah 73.18 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.18,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sumatera Selatan pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sumatera Selatan pada tahun 2023 adalah 73.18.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sumatera Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.18,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Bengkulu mencapai 74.30.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.3,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Bengkulu adalah 74.30 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.3,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Bengkulu pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Bengkulu pada tahun 2023 adalah 74.30.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bengkulu",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.3,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Lampung mencapai 72.48.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.48,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Lampung adalah 72.48 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.48,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Lampung pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Lampung pada tahun 2023 adalah 72.48.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Lampung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.48,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kepulauan Bangka Belitung mencapai 74.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kepulauan Bangka Belitung adalah 74.09 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kepulauan Bangka Belitung pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kepulauan Bangka Belitung pada tahun 2023 adalah 74.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Bangka Belitung",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.09,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kepulauan Riau mencapai 79.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 79.08,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kepulauan Riau adalah 79.08 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 79.08,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kepulauan Riau pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kepulauan Riau pada tahun 2023 adalah 79.08.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kepulauan Riau",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 79.08,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM DKI Jakarta mencapai 83.55.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 83.55,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk DKI Jakarta adalah 83.55 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 83.55,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM DKI Jakarta pada tahun 2023? A: Nilai Indeks Pembangunan Manusia DKI Jakarta pada tahun 2023 adalah 83.55.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DKI Jakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 83.55,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Jawa Barat mencapai 74.24.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.24,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Barat adalah 74.24 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.24,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Jawa Barat pada tahun 2023 adalah 74.24.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.24,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Jawa Tengah mencapai 73.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.39,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Tengah adalah 73.39 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.39,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Tengah pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Jawa Tengah pada tahun 2023 adalah 73.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.39,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM DI Yogyakarta mencapai 81.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 81.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk DI Yogyakarta adalah 81.09 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 81.09,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM DI Yogyakarta pada tahun 2023? A: Nilai Indeks Pembangunan Manusia DI Yogyakarta pada tahun 2023 adalah 81.09.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "DI Yogyakarta",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 81.09,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Jawa Timur mencapai 74.65.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.65,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Jawa Timur adalah 74.65 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.65,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Jawa Timur pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Jawa Timur pada tahun 2023 adalah 74.65.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Jawa Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.65,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Banten mencapai 75.77.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.77,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Banten adalah 75.77 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.77,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Banten pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Banten pada tahun 2023 adalah 75.77.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Banten",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.77,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Bali mencapai 78.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.01,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Bali adalah 78.01 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.01,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Bali pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Bali pada tahun 2023 adalah 78.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Bali",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.01,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Nusa Tenggara Barat mencapai 72.37.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.37,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Nusa Tenggara Barat adalah 72.37 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.37,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Nusa Tenggara Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Nusa Tenggara Barat pada tahun 2023 adalah 72.37.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.37,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Nusa Tenggara Timur mencapai 68.40.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 68.4,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Nusa Tenggara Timur adalah 68.40 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 68.4,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Nusa Tenggara Timur pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Nusa Tenggara Timur pada tahun 2023 adalah 68.40.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Nusa Tenggara Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 68.4,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kalimantan Barat mencapai 70.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.47,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Barat adalah 70.47 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.47,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kalimantan Barat pada tahun 2023 adalah 70.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.47,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kalimantan Tengah mencapai 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Tengah adalah 73.73 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Tengah pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kalimantan Tengah pada tahun 2023 adalah 73.73.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 73.73,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kalimantan Selatan mencapai 74.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.66,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Selatan adalah 74.66 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.66,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Selatan pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kalimantan Selatan pada tahun 2023 adalah 74.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.66,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kalimantan Timur mencapai 78.20.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.2,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Timur adalah 78.20 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.2,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Timur pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kalimantan Timur pada tahun 2023 adalah 78.20.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Timur",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 78.2,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Kalimantan Utara mencapai 72.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.88,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Kalimantan Utara adalah 72.88 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.88,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Kalimantan Utara pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Kalimantan Utara pada tahun 2023 adalah 72.88.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Kalimantan Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.88,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sulawesi Utara mencapai 75.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Utara adalah 75.04 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.04,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Utara pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sulawesi Utara pada tahun 2023 adalah 75.04.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 75.04,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sulawesi Tengah mencapai 71.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.66,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Tengah adalah 71.66 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.66,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Tengah pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sulawesi Tengah pada tahun 2023 adalah 71.66.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tengah",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.66,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sulawesi Selatan mencapai 74.60.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.6,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Selatan adalah 74.60 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.6,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Selatan pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sulawesi Selatan pada tahun 2023 adalah 74.60.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Selatan",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.6,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sulawesi Tenggara mencapai 72.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Tenggara adalah 72.94 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.94,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Tenggara pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sulawesi Tenggara pada tahun 2023 adalah 72.94.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Tenggara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.94,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Gorontalo mencapai 71.25.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.25,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Gorontalo adalah 71.25 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.25,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Gorontalo pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Gorontalo pada tahun 2023 adalah 71.25.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Gorontalo",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 71.25,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Sulawesi Barat mencapai 69.80.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 69.8,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Sulawesi Barat adalah 69.80 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 69.8,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Sulawesi Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Sulawesi Barat pada tahun 2023 adalah 69.80.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Sulawesi Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 69.8,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Maluku mencapai 72.75.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.75,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Maluku adalah 72.75 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.75,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Maluku pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Maluku pada tahun 2023 adalah 72.75.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 72.75,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Maluku Utara mencapai 70.98.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.98,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Maluku Utara adalah 70.98 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.98,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Maluku Utara pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Maluku Utara pada tahun 2023 adalah 70.98.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Maluku Utara",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 70.98,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Papua Barat mencapai 67.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 67.47,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Papua Barat adalah 67.47 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 67.47,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Papua Barat pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Papua Barat pada tahun 2023 adalah 67.47.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua Barat",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 67.47,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Papua mencapai 63.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 63.01,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Papua adalah 63.01 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 63.01,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Papua pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Papua pada tahun 2023 adalah 63.01.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Papua",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 63.01,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Pada tahun 2023, IPM Indonesia mencapai 74.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.39,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Berdasarkan data Badan Pusat Statistik, nilai Indeks Pembangunan Manusia untuk Indonesia adalah 74.39 di tahun 2023.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.39,
+      "type": "variation",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Q: Berapa nilai IPM Indonesia pada tahun 2023? A: Nilai Indeks Pembangunan Manusia Indonesia pada tahun 2023 adalah 74.39.",
+    "metadata": {
+      "tema": "ipm",
+      "province": "Indonesia",
+      "tahun": 2023,
+      "sumber": "Indeks Pembangunan Manusia Menurut Provinsi, 2023.csv",
+      "value": 74.39,
+      "type": "qa_pair",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Indeks Pembangunan Manusia (IPM) adalah pengukuran perbandingan dari harapan hidup, melek huruf, pendidikan dan standar hidup untuk semua negara di seluruh dunia. IPM digunakan untuk mengklasifikasikan apakah sebuah negara adalah negara maju, negara berkembang atau negara terbelakang dan juga untuk mengukur pengaruh dari kebijakan ekonomi terhadap kualitas hidup. Rentang nilai IPM antara 0-100, dengan kategori: sangat rendah (<60), rendah (60-70), sedang (70-80), dan tinggi (>80).",
+    "metadata": {
+      "tema": "ipm",
+      "type": "reference",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Dalam perhitungan IPM, terdapat tiga dimensi dasar: umur panjang dan hidup sehat yang diukur melalui angka harapan hidup, pengetahuan yang diukur melalui rata-rata lama sekolah dan harapan lama sekolah, dan standar hidup layak yang diukur melalui paritas daya beli atau pengeluaran per kapita.",
+    "metadata": {
+      "tema": "ipm",
+      "type": "reference",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Kemiskinan di Indonesia diukur berdasarkan garis kemiskinan nasional yang ditetapkan oleh Badan Pusat Statistik (BPS). Pengukuran kemiskinan di Indonesia didasarkan pada konsep kemampuan pemenuhan kebutuhan dasar, dengan menggunakan pendekatan kebutuhan dasar (basic needs approach) untuk menentukan garis kemiskinan. Seseorang dikategorikan miskin jika memiliki rata-rata pengeluaran per kapita per bulan di bawah garis kemiskinan.",
+    "metadata": {
+      "tema": "kemiskinan",
+      "type": "reference",
+      "augmented": true
+    }
+  },
+  {
+    "text": "Inflasi adalah kenaikan harga barang dan jasa secara umum dan terus-menerus dalam jangka waktu tertentu. BPS mengukur inflasi berdasarkan perubahan Indeks Harga Konsumen (IHK) dengan memantau pergerakan harga dari paket komoditas yang dikonsumsi masyarakat. Inflasi menjadi indikator penting untuk mengukur stabilitas ekonomi suatu negara atau daerah.",
+    "metadata": {
+      "tema": "inflasi",
+      "type": "reference",
+      "augmented": true
+    }
+  }
+]

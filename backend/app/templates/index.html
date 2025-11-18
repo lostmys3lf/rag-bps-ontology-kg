@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPS Indonesia RAG QA System v2.0</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Header Section -->
+            <div class="header">
+                <h1 class="title">🇮🇩 BPS Indonesia RAG QA System v2.0</h1>
+                <p class="subtitle"><strong>Powered by IndoBERT</strong> | Indonesian Language Optimized</p>
+            </div>
+            
+            <!-- Query Section -->
+            <div class="query-section">
+                <h3 class="section-title">Tanyakan tentang Data BPS</h3>
+                <p class="query-hint">Contoh pertanyaan: "IPM Jakarta 2020", "Provinsi dengan pengangguran tertinggi", "Bandingkan kemiskinan Jawa Barat dan Jawa Timur"</p>
+                
+                <textarea 
+                    id="question" 
+                    class="question-input" 
+                    placeholder="Masukkan pertanyaan Anda tentang data statistik Indonesia..."
+                    rows="4"
+                ></textarea>
+                
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="top_k" class="control-label">Number of contexts:</label>
+                        <input type="number" id="top_k" class="number-input" value="3" min="1" max="10">
+                    </div>
+                    <button id="submit-btn" class="btn-primary" onclick="askQuestion()">
+                        <span class="btn-icon">🔍</span>
+                        Tanya
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Loading Section -->
+            <div id="loading" class="loading-container" style="display: none;">
+                <div class="loader"></div>
+                <p class="loading-text">Pertanyaan anda sedang diproses, mohon tunggu sebentar...</p>
+            </div>
+            
+            <!-- Error Section -->
+            <div id="error-container" class="alert-error" style="display: none;">
+                <p id="error-text"></p>
+            </div>
+            
+            <!-- Results Section -->
+            <div id="result" class="result-container" style="display: none;">
+                <!-- Answer Section -->
+                <div class="answer-section">
+                    <h3 class="section-heading">Answer:</h3>
+                    <div id="answer" class="answer-content"></div>
+                </div>
+                
+                <!-- Sources Section -->
+                <div class="sources-section">
+                    <h3 class="section-heading">Sources:</h3>
+                    <div id="sources" class="sources-content"></div>
+                </div>
+                
+                <!-- Contexts Section -->
+                <div class="contexts-section">
+                    <h3 class="section-heading">Contexts Used:</h3>
+                    <div id="contexts" class="contexts-content"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', path='/app.js') }}"></script>
+</body>
+</html>

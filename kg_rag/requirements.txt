@@ -1,0 +1,45 @@
+# Knowledge Graph RAG System Requirements
+
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# Knowledge Graph and Graph Database
+networkx==3.2
+neo4j==5.15.0
+py2neo==2021.2.4
+
+# Data processing
+pandas==2.1.4
+numpy==1.25.2
+json-repair==0.25.0
+
+# Indonesian Language Processing
+transformers==4.36.2
+torch==2.1.2
+sentence-transformers==2.2.2
+
+# LLM Integration
+openai==1.6.1
+langchain==0.1.0
+langchain-openai==0.0.2
+
+# Text processing and NLP
+nltk==3.8.1
+spacy==3.7.2
+regex==2023.10.3
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+tqdm==4.66.1
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# CORS and web utilities
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Logging and monitoring
+structlog==23.2.0

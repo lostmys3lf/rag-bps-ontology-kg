@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇮🇩 BPS Knowledge Graph RAG - Sistem Tanya Jawab Data Statistik</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-network-wired"></i>
+                    <h1>BPS Knowledge Graph RAG</h1>
+                </div>
+                <div class="subtitle">
+                    Sistem Tanya Jawab Data Statistik Indonesia Berbasis Knowledge Graph
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Query Section -->
+            <section class="query-section">
+                <div class="query-card">
+                    <h2>
+                        <i class="fas fa-question-circle"></i>
+                        Tanyakan tentang Data BPS
+                    </h2>
+                    <p class="query-help">
+                        Contoh pertanyaan: "IPM Jakarta 2020", "Provinsi dengan pengangguran tertinggi", 
+                        "Bandingkan kemiskinan Jawa Barat dan Jawa Timur"
+                    </p>
+                    
+                    <form id="query-form" class="query-form">
+                        <div class="input-group">
+                            <input 
+                                type="text" 
+                                id="question-input" 
+                                placeholder="Masukkan pertanyaan Anda tentang data BPS..."
+                                required
+                            >
+                            <button type="submit" id="submit-btn">
+                                <i class="fas fa-search"></i>
+                                <span>Tanya</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Loading Section -->
+            <section id="loading-section" class="loading-section hidden">
+                <div class="loading-card">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <div class="loading-graph">
+                            <div class="node node-1"></div>
+                            <div class="node node-2"></div>
+                            <div class="node node-3"></div>
+                            <div class="connection con-1"></div>
+                            <div class="connection con-2"></div>
+                        </div>
+                    </div>
+                    <h3>Memproses Pertanyaan Anda</h3>
+                    <p id="loading-text">Menganalisis entitas dalam pertanyaan...</p>
+                    <div class="loading-steps">
+                        <div class="step" id="step-1">
+                            <i class="fas fa-search"></i>
+                            <span>Ekstraksi Entitas</span>
+                        </div>
+                        <div class="step" id="step-2">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Query Knowledge Graph</span>
+                        </div>
+                        <div class="step" id="step-3">
+                            <i class="fas fa-brain"></i>
+                            <span>Generasi Jawaban</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="results-section hidden">
+                <!-- Answer Card -->
+                <div class="answer-card">
+                    <h2>
+                        <i class="fas fa-lightbulb"></i>
+                        Jawaban                        <span class="confidence-badge" id="confidence-badge" data-tooltip="Persentase key-path ditemukan vs total context (confidence)">
+                            <i class="fas fa-star"></i>
+                            <span id="confidence-score">0%</span>
+                        </span>
+                    </h2>
+                    <div class="answer-content" id="answer-content">
+                        <!-- Answer will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Reasoning Card -->
+                <div class="reasoning-card">
+                    <h3>
+                        <i class="fas fa-route"></i>
+                        Reasoning Path
+                        <button class="toggle-btn" id="reasoning-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </h3>
+                    <div class="reasoning-content" id="reasoning-content">
+                        <!-- Reasoning will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Knowledge Graph Visualization -->
+                <div class="kg-visualization-card">
+                    <h3>
+                        <i class="fas fa-project-diagram"></i>
+                        Knowledge Graph Paths
+                        <button class="toggle-btn" id="kg-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </h3>
+                    <div class="kg-content" id="kg-content">
+                        <!-- KG visualization will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Sources Card -->
+                <div class="sources-card">
+                    <h3>
+                        <i class="fas fa-database"></i>
+                        Sumber Data
+                    </h3>
+                    <div class="sources-content" id="sources-content">
+                        <!-- Sources will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Metadata Card -->
+                <div class="metadata-card">
+                    <h3>
+                        <i class="fas fa-info-circle"></i>
+                        Metadata
+                        <button class="toggle-btn" id="metadata-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </h3>
+                    <div class="metadata-content" id="metadata-content">
+                        <!-- Metadata will be populated here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Error Section -->
+            <section id="error-section" class="error-section hidden">
+                <div class="error-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Terjadi Kesalahan</h3>
+                    <p id="error-message">Mohon coba lagi dalam beberapa saat.</p>
+                    <button class="retry-btn" onclick="clearError()">
+                        <i class="fas fa-redo"></i>
+                        Coba Lagi
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p>
+                        <i class="fas fa-database"></i>
+                        Data dari Badan Pusat Statistik (BPS) Indonesia
+                    </p>
+                    <p>
+                        <i class="fas fa-code"></i>
+                        Powered by Knowledge Graph & Large Language Models
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <a href="/health" target="_blank">
+                        <i class="fas fa-heart"></i>
+                        Status Sistem
+                    </a>
+                    <a href="/stats" target="_blank">
+                        <i class="fas fa-chart-bar"></i>
+                        Statistik
+                    </a>
+                    <a href="/docs" target="_blank">
+                        <i class="fas fa-book"></i>
+                        API Docs
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Example Queries Modal (Optional) -->
+    <div id="examples-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Contoh Pertanyaan</h3>
+                <button class="close-btn" onclick="closeExamples()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="example-category">
+                    <h4>Data Provinsi</h4>
+                    <ul>
+                        <li>"IPM DKI Jakarta tahun 2020"</li>
+                        <li>"Tingkat pengangguran di Jawa Barat"</li>
+                        <li>"Persentase kemiskinan Aceh 2023"</li>
+                    </ul>
+                </div>
+                <div class="example-category">
+                    <h4>Perbandingan</h4>
+                    <ul>
+                        <li>"Bandingkan IPM Jakarta dan Surabaya"</li>
+                        <li>"Provinsi dengan pengangguran tertinggi"</li>
+                        <li>"Daerah dengan kemiskinan terendah"</li>
+                    </ul>
+                </div>
+                <div class="example-category">
+                    <h4>Tren Temporal</h4>
+                    <ul>
+                        <li>"Perkembangan IPM Indonesia 2020-2023"</li>
+                        <li>"Inflasi tahun 2025"</li>
+                        <li>"Pertumbuhan ekonomi terbaru"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
